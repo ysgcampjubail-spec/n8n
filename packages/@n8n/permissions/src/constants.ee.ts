@@ -44,6 +44,7 @@ export const RESOURCES = {
 	oidc: ['manage'] as const,
 	provisioning: ['manage'] as const,
 	dataTable: [...DEFAULT_OPERATIONS, 'readRow', 'writeRow', 'listProject'] as const,
+	document: [...DEFAULT_OPERATIONS, 'listProject'] as const,
 	execution: ['delete', 'read', 'retry', 'list', 'get'] as const,
 	workflowTags: ['update', 'list'] as const,
 	role: ['manage'] as const,
