@@ -74,6 +74,9 @@ export { RetrieveTagQueryDto } from './tag/retrieve-tag-query.dto';
 export { UpdateApiKeyRequestDto } from './api-keys/update-api-key-request.dto';
 export { CreateApiKeyRequestDto } from './api-keys/create-api-key-request.dto';
 
+export { CreateDocumentDto } from './documents/create-document.dto';
+export { UpdateDocumentDto } from './documents/update-document.dto';
+export { ListDocumentsQueryDto } from './documents/list-documents-query.dto';
 export { CreateFolderDto } from './folders/create-folder.dto';
 export { UpdateFolderDto } from './folders/update-folder.dto';
 export { DeleteFolderDto } from './folders/delete-folder.dto';

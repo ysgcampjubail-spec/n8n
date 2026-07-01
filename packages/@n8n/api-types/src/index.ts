@@ -166,3 +166,11 @@ export type {
 	AutocompletionSecretsResponse,
 	TestSecretProviderConnectionResponse,
 } from './schemas/secrets-provider.schema';
+
+export type { DocumentDto, DocumentsListResponse } from './schemas/document.schema';
+export {
+	documentNameSchema,
+	documentContentSchema,
+	documentMimeTypeSchema,
+	documentIdSchema,
+} from './schemas/document.schema';
